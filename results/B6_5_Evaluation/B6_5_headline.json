@@ -1,0 +1,540 @@
+{
+ "single_class": {
+  "fsc147": {
+   "Ours A v1.1": {
+    "MAE": 24.563025210084035,
+    "RMSE": 136.5859411789189,
+    "NAE": 0.3935212353174531,
+    "SRE": 4.346619353812712
+   },
+   "Ours A v1": {
+    "MAE": 24.757983193277312,
+    "RMSE": 136.90559220306008,
+    "NAE": 0.3944142018790778,
+    "SRE": 4.377043724775764
+   },
+   "Ours B v1.1": {
+    "MAE": 26.873109243697478,
+    "RMSE": 139.57318191272884,
+    "NAE": 0.3515511641996104,
+    "SRE": 5.244279078372476
+   },
+   "Ours B v1": {
+    "MAE": 26.88403361344538,
+    "RMSE": 139.60100406563862,
+    "NAE": 0.35161818179190374,
+    "SRE": 5.246320373687932
+   },
+   "B0": {
+    "MAE": 33.05882352941177,
+    "RMSE": 144.07566872767842,
+    "NAE": 0.3959142357447516,
+    "SRE": 4.907160066748939
+   },
+   "SAM": {
+    "MAE": 46.72436974789916,
+    "RMSE": 138.69725206756058,
+    "NAE": 1.2828220260132208,
+    "SRE": 8.81238826389695
+   },
+   "TFOC": {
+    "MAE": 24.69831932773109,
+    "RMSE": 137.2805169575583,
+    "NAE": 0.35234310458457463,
+    "SRE": 4.429627528255843
+   },
+   "OmniCount": {
+    "MAE": 29.339495798319327,
+    "RMSE": 137.52591199693327,
+    "NAE": 0.4515030867276544,
+    "SRE": 4.893297497938651
+   },
+   "OmniCount (count.py)": {
+    "MAE": 44.62521008403361,
+    "RMSE": 148.2231114108138,
+    "NAE": 0.5537595531822681,
+    "SRE": 5.823677106044397
+   }
+  },
+  "carpk": {
+   "Ours A v1.1": {
+    "MAE": 7.26797385620915,
+    "RMSE": 9.897073795661807,
+    "NAE": 0.08554004933150465,
+    "SRE": 0.93287700561455
+   },
+   "Ours A v1": {
+    "MAE": 7.26797385620915,
+    "RMSE": 9.897073795661807,
+    "NAE": 0.08554004933150465,
+    "SRE": 0.93287700561455
+   },
+   "Ours B v1.1": {
+    "MAE": 15.128540305010894,
+    "RMSE": 19.15582245086499,
+    "NAE": 0.15290427372671708,
+    "SRE": 1.7433888937639814
+   },
+   "Ours B v1": {
+    "MAE": 15.128540305010894,
+    "RMSE": 19.15582245086499,
+    "NAE": 0.15290427372671708,
+    "SRE": 1.7433888937639814
+   },
+   "B0": {
+    "MAE": 30.880174291939,
+    "RMSE": 41.26100566194787,
+    "NAE": 0.6146915238594326,
+    "SRE": 4.8829655843956425
+   },
+   "SAM": {
+    "MAE": 17.265795206971678,
+    "RMSE": 20.94369461739212,
+    "NAE": 0.7209690324456456,
+    "SRE": 5.476218076238092
+   },
+   "TFOC": {
+    "MAE": 37.4880174291939,
+    "RMSE": 44.37002756822705,
+    "NAE": 0.3970824541471115,
+    "SRE": 4.162847118067765
+   },
+   "OmniCount": {
+    "MAE": 49.673202614379086,
+    "RMSE": 55.140462350576044,
+    "NAE": 0.5350990912586524,
+    "SRE": 5.217662044729367
+   },
+   "OmniCount (count.py)": {
+    "MAE": 77.74074074074075,
+    "RMSE": 83.11009313975858,
+    "NAE": 0.7555522408337938,
+    "SRE": 7.681130966756652
+   }
+  }
+ },
+ "multi_label": {
+  "voc": {
+   "standard, full test": {
+    "Ours A": {
+     "standard mRMSE": 2.2341563542672107,
+     "mRMSE-nz": 8.197537494919118,
+     "MAE_nz": 4.91208071278826,
+     "FP per absent query": 0.1575901452826886
+    },
+    "Ours B": {
+     "standard mRMSE": 4.599193023537409,
+     "mRMSE-nz": 15.851086020178593,
+     "MAE_nz": 6.935927672955975,
+     "FP per absent query": 0.218733590057763
+    }
+   },
+   "present classes, full test": {
+    "Ours A": {
+     "standard mRMSE": null,
+     "mRMSE-nz": 8.197537494919118,
+     "MAE_nz": 4.91208071278826,
+     "FP per absent query": null
+    },
+    "Ours B": {
+     "standard mRMSE": null,
+     "mRMSE-nz": 15.851086020178593,
+     "MAE_nz": 6.935927672955975,
+     "FP per absent query": null
+    },
+    "TFOC": {
+     "standard mRMSE": null,
+     "mRMSE-nz": 15.134287713100344,
+     "MAE_nz": 8.647405660377359,
+     "FP per absent query": null
+    },
+    "OmniCount": {
+     "standard mRMSE": null,
+     "mRMSE-nz": 15.541897688755531,
+     "MAE_nz": 8.716981132075471,
+     "FP per absent query": null
+    },
+    "OmniCount (count.py)": {
+     "standard mRMSE": null,
+     "mRMSE-nz": 4.006035388840809,
+     "MAE_nz": 2.0417976939203353,
+     "FP per absent query": null
+    }
+   },
+   "standard, subset": {
+    "Ours A": {
+     "standard mRMSE": 2.1091166096960094,
+     "mRMSE-nz": 7.573195188397749,
+     "MAE_nz": 4.43848167539267,
+     "FP per absent query": 0.15905153746210482
+    },
+    "Ours B": {
+     "standard mRMSE": 4.316364998824929,
+     "mRMSE-nz": 13.2493972485493,
+     "MAE_nz": 6.50261780104712,
+     "FP per absent query": 0.2532481593763534
+    },
+    "TFOC": {
+     "standard mRMSE": 12.677806685180446,
+     "mRMSE-nz": 12.79615153213044,
+     "MAE_nz": 7.393979057591623,
+     "FP per absent query": 6.704092680814205
+    },
+    "OmniCount": {
+     "standard mRMSE": 31.324030348618273,
+     "mRMSE-nz": 12.978574308291172,
+     "MAE_nz": 7.958115183246074,
+     "FP per absent query": 23.60415764400173
+    },
+    "OmniCount (count.py)": {
+     "standard mRMSE": 7.686500926734867,
+     "mRMSE-nz": 3.189710100181051,
+     "MAE_nz": 1.8193717277486912,
+     "FP per absent query": 5.493503681247293
+    }
+   }
+  },
+  "omnicount": {
+   "standard, full test": {
+    "Ours A": {
+     "standard mRMSE": 2.2389699263038523,
+     "mRMSE-nz": 7.30831758487737,
+     "MAE_nz": 2.8489611081513053,
+     "FP per absent query": 0.3612993438743681
+    },
+    "Ours B": {
+     "standard mRMSE": 2.6792210687996447,
+     "mRMSE-nz": 8.786884413394528,
+     "MAE_nz": 3.3588172615876397,
+     "FP per absent query": 0.34663511527015883
+    }
+   },
+   "present classes, full test": {
+    "Ours A": {
+     "standard mRMSE": null,
+     "mRMSE-nz": 7.308317584877368,
+     "MAE_nz": 2.8489611081513053,
+     "FP per absent query": null
+    },
+    "Ours B": {
+     "standard mRMSE": null,
+     "mRMSE-nz": 8.786884413394528,
+     "MAE_nz": 3.3588172615876397,
+     "FP per absent query": null
+    },
+    "TFOC": {
+     "standard mRMSE": null,
+     "mRMSE-nz": 15.649653395592464,
+     "MAE_nz": 10.620404901438466,
+     "FP per absent query": null
+    },
+    "OmniCount": {
+     "standard mRMSE": null,
+     "mRMSE-nz": 14.179539929482667,
+     "MAE_nz": 8.272775705913691,
+     "FP per absent query": null
+    },
+    "OmniCount (count.py)": {
+     "standard mRMSE": null,
+     "mRMSE-nz": 4.447616928870318,
+     "MAE_nz": 2.7730420884389986,
+     "FP per absent query": null
+    }
+   },
+   "standard, subset": {
+    "Ours A": {
+     "standard mRMSE": 0.7836921435937281,
+     "mRMSE-nz": 0.8783708942555796,
+     "MAE_nz": 0.5831973898858075,
+     "FP per absent query": 0.2337228714524207
+    },
+    "Ours B": {
+     "standard mRMSE": 1.157092068960322,
+     "mRMSE-nz": 1.4533275828792873,
+     "MAE_nz": 0.5889070146818923,
+     "FP per absent query": 0.21285475792988315
+    },
+    "TFOC": {
+     "standard mRMSE": 4.566938362256425,
+     "mRMSE-nz": 4.099740370738095,
+     "MAE_nz": 3.823817292006525,
+     "FP per absent query": 4.757929883138564
+    },
+    "OmniCount": {
+     "standard mRMSE": 6.587051298270692,
+     "mRMSE-nz": 5.120193735781874,
+     "MAE_nz": 4.035889070146819,
+     "FP per absent query": 7.16110183639399
+    },
+    "OmniCount (count.py)": {
+     "standard mRMSE": 2.483738910676148,
+     "mRMSE-nz": 1.6806703136818855,
+     "MAE_nz": 1.1517128874388254,
+     "FP per absent query": 2.6686143572621037
+    }
+   }
+  }
+ },
+ "bootstrap": [
+  {
+   "dataset": "fsc147",
+   "primary": "Ours A v1.1",
+   "other": "Ours B v1.1",
+   "stat primary": 24.563025,
+   "stat other": 26.873109,
+   "delta (primary - other)": -2.310084,
+   "CI 2.5%": -4.032815,
+   "CI 97.5%": -0.758803,
+   "P(primary better)": 0.9982,
+   "p (two-sided)": 0.0036,
+   "resamples": 10000
+  },
+  {
+   "dataset": "fsc147",
+   "primary": "Ours A v1.1",
+   "other": "B0",
+   "stat primary": 24.563025,
+   "stat other": 33.058824,
+   "delta (primary - other)": -8.495798,
+   "CI 2.5%": -10.333739,
+   "CI 97.5%": -6.729391,
+   "P(primary better)": 1.0,
+   "p (two-sided)": 0.0,
+   "resamples": 10000
+  },
+  {
+   "dataset": "fsc147",
+   "primary": "Ours A v1.1",
+   "other": "SAM",
+   "stat primary": 24.563025,
+   "stat other": 46.72437,
+   "delta (primary - other)": -22.161345,
+   "CI 2.5%": -24.255525,
+   "CI 97.5%": -19.98229,
+   "P(primary better)": 1.0,
+   "p (two-sided)": 0.0,
+   "resamples": 10000
+  },
+  {
+   "dataset": "fsc147",
+   "primary": "Ours A v1.1",
+   "other": "TFOC",
+   "stat primary": 24.563025,
+   "stat other": 24.698319,
+   "delta (primary - other)": -0.135294,
+   "CI 2.5%": -1.893277,
+   "CI 97.5%": 1.57145,
+   "P(primary better)": 0.5593,
+   "p (two-sided)": 0.8814,
+   "resamples": 10000
+  },
+  {
+   "dataset": "fsc147",
+   "primary": "Ours A v1.1",
+   "other": "OmniCount",
+   "stat primary": 24.563025,
+   "stat other": 29.339496,
+   "delta (primary - other)": -4.776471,
+   "CI 2.5%": -6.408466,
+   "CI 97.5%": -3.170504,
+   "P(primary better)": 1.0,
+   "p (two-sided)": 0.0,
+   "resamples": 10000
+  },
+  {
+   "dataset": "fsc147",
+   "primary": "Ours A v1.1",
+   "other": "OmniCount (count.py)",
+   "stat primary": 24.563025,
+   "stat other": 44.62521,
+   "delta (primary - other)": -20.062185,
+   "CI 2.5%": -22.284895,
+   "CI 97.5%": -17.893256,
+   "P(primary better)": 1.0,
+   "p (two-sided)": 0.0,
+   "resamples": 10000
+  },
+  {
+   "dataset": "carpk",
+   "primary": "Ours A v1.1",
+   "other": "Ours B v1.1",
+   "stat primary": 7.267974,
+   "stat other": 15.12854,
+   "delta (primary - other)": -7.860566,
+   "CI 2.5%": -8.525054,
+   "CI 97.5%": -7.211275,
+   "P(primary better)": 1.0,
+   "p (two-sided)": 0.0,
+   "resamples": 10000
+  },
+  {
+   "dataset": "carpk",
+   "primary": "Ours A v1.1",
+   "other": "B0",
+   "stat primary": 7.267974,
+   "stat other": 30.880174,
+   "delta (primary - other)": -23.6122,
+   "CI 2.5%": -25.756046,
+   "CI 97.5%": -21.518519,
+   "P(primary better)": 1.0,
+   "p (two-sided)": 0.0,
+   "resamples": 10000
+  },
+  {
+   "dataset": "carpk",
+   "primary": "Ours A v1.1",
+   "other": "SAM",
+   "stat primary": 7.267974,
+   "stat other": 17.265795,
+   "delta (primary - other)": -9.997821,
+   "CI 2.5%": -11.283333,
+   "CI 97.5%": -8.694989,
+   "P(primary better)": 1.0,
+   "p (two-sided)": 0.0,
+   "resamples": 10000
+  },
+  {
+   "dataset": "carpk",
+   "primary": "Ours A v1.1",
+   "other": "TFOC",
+   "stat primary": 7.267974,
+   "stat other": 37.488017,
+   "delta (primary - other)": -30.220044,
+   "CI 2.5%": -32.350871,
+   "CI 97.5%": -28.100218,
+   "P(primary better)": 1.0,
+   "p (two-sided)": 0.0,
+   "resamples": 10000
+  },
+  {
+   "dataset": "carpk",
+   "primary": "Ours A v1.1",
+   "other": "OmniCount",
+   "stat primary": 7.267974,
+   "stat other": 49.673203,
+   "delta (primary - other)": -42.405229,
+   "CI 2.5%": -44.335566,
+   "CI 97.5%": -40.448802,
+   "P(primary better)": 1.0,
+   "p (two-sided)": 0.0,
+   "resamples": 10000
+  },
+  {
+   "dataset": "carpk",
+   "primary": "Ours A v1.1",
+   "other": "OmniCount (count.py)",
+   "stat primary": 7.267974,
+   "stat other": 77.740741,
+   "delta (primary - other)": -70.472767,
+   "CI 2.5%": -72.886765,
+   "CI 97.5%": -68.039161,
+   "P(primary better)": 1.0,
+   "p (two-sided)": 0.0,
+   "resamples": 10000
+  },
+  {
+   "dataset": "voc",
+   "primary": "Ours A",
+   "other": "Ours B",
+   "stat primary": 4.912081,
+   "stat other": 6.935928,
+   "delta (primary - other)": -2.023847,
+   "CI 2.5%": -2.288957,
+   "CI 97.5%": -1.773365,
+   "P(primary better)": 1.0,
+   "p (two-sided)": 0.0,
+   "resamples": 10000
+  },
+  {
+   "dataset": "voc",
+   "primary": "Ours A",
+   "other": "TFOC",
+   "stat primary": 4.912081,
+   "stat other": 8.647406,
+   "delta (primary - other)": -3.735325,
+   "CI 2.5%": -4.007846,
+   "CI 97.5%": -3.466908,
+   "P(primary better)": 1.0,
+   "p (two-sided)": 0.0,
+   "resamples": 10000
+  },
+  {
+   "dataset": "voc",
+   "primary": "Ours A",
+   "other": "OmniCount",
+   "stat primary": 4.912081,
+   "stat other": 8.716981,
+   "delta (primary - other)": -3.8049,
+   "CI 2.5%": -4.103814,
+   "CI 97.5%": -3.529674,
+   "P(primary better)": 1.0,
+   "p (two-sided)": 0.0,
+   "resamples": 10000
+  },
+  {
+   "dataset": "voc",
+   "primary": "Ours A",
+   "other": "OmniCount (count.py)",
+   "stat primary": 4.912081,
+   "stat other": 2.041798,
+   "delta (primary - other)": 2.870283,
+   "CI 2.5%": 2.728607,
+   "CI 97.5%": 3.010236,
+   "P(primary better)": 0.0,
+   "p (two-sided)": 0.0,
+   "resamples": 10000
+  },
+  {
+   "dataset": "omnicount",
+   "primary": "Ours A",
+   "other": "Ours B",
+   "stat primary": 2.848961,
+   "stat other": 3.358817,
+   "delta (primary - other)": -0.509856,
+   "CI 2.5%": -0.707419,
+   "CI 97.5%": -0.34068,
+   "P(primary better)": 1.0,
+   "p (two-sided)": 0.0,
+   "resamples": 10000
+  },
+  {
+   "dataset": "omnicount",
+   "primary": "Ours A",
+   "other": "TFOC",
+   "stat primary": 2.848961,
+   "stat other": 10.620405,
+   "delta (primary - other)": -7.771444,
+   "CI 2.5%": -8.296415,
+   "CI 97.5%": -7.264846,
+   "P(primary better)": 1.0,
+   "p (two-sided)": 0.0,
+   "resamples": 10000
+  },
+  {
+   "dataset": "omnicount",
+   "primary": "Ours A",
+   "other": "OmniCount",
+   "stat primary": 2.848961,
+   "stat other": 8.272776,
+   "delta (primary - other)": -5.423815,
+   "CI 2.5%": -5.894643,
+   "CI 97.5%": -4.955464,
+   "P(primary better)": 1.0,
+   "p (two-sided)": 0.0,
+   "resamples": 10000
+  },
+  {
+   "dataset": "omnicount",
+   "primary": "Ours A",
+   "other": "OmniCount (count.py)",
+   "stat primary": 2.848961,
+   "stat other": 2.773042,
+   "delta (primary - other)": 0.075919,
+   "CI 2.5%": -0.137007,
+   "CI 97.5%": 0.297315,
+   "P(primary better)": 0.2455,
+   "p (two-sided)": 0.4922,
+   "resamples": 10000
+  }
+ ]
+}

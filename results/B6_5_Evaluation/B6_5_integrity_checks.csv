@@ -1,0 +1,60 @@
+check,ok,detail
+carpk | B0: images,True,459/459
+carpk | OmniCount: images,True,459/459
+carpk | OmniCount (count.py): images,True,459/459
+carpk | Ours A v1: images,True,459/459
+carpk | Ours A v1.1: images,True,459/459
+carpk | Ours B v1: images,True,459/459
+carpk | Ours B v1.1: images,True,459/459
+carpk | SAM: images,True,459/459
+carpk | TFOC: images,True,459/459
+fsc147 | B0: images,True,1190/1190
+fsc147 | OmniCount: images,True,1190/1190
+fsc147 | OmniCount (count.py): images,True,1190/1190
+"fsc147 | OmniCount grid64 (count.py, variant): images",True,1190/1190
+fsc147 | OmniCount grid64 (variant): images,True,1190/1190
+fsc147 | Ours A v1: images,True,1190/1190
+fsc147 | Ours A v1.1: images,True,1190/1190
+fsc147 | Ours B v1: images,True,1190/1190
+fsc147 | Ours B v1.1: images,True,1190/1190
+fsc147 | SAM: images,True,1190/1190
+fsc147 | TFOC: images,True,1190/1190
+omnicount | OmniCount: images,True,1957/1957
+omnicount | OmniCount (count.py): images,True,1957/1957
+omnicount | Ours A: images,True,1957/1957
+omnicount | Ours B: images,True,1957/1957
+omnicount | TFOC: images,True,1957/1957
+voc | OmniCount: images,True,4952/4952
+voc | OmniCount (count.py): images,True,4952/4952
+voc | Ours A: images,True,4952/4952
+voc | Ours B: images,True,4952/4952
+voc | TFOC: images,True,4952/4952
+voc | Ours A: present-class pairs,True,7632/7632
+voc | Ours B: present-class pairs,True,7632/7632
+voc | TFOC: present-class pairs,True,7632/7632
+voc | OmniCount: present-class pairs,True,7632/7632
+voc | OmniCount (count.py): present-class pairs,True,7632/7632
+voc | Ours A: standard pairs on the subset,True,10000/10000
+voc | Ours B: standard pairs on the subset,True,10000/10000
+voc | TFOC: standard pairs on the subset,True,10000/10000
+voc | OmniCount: standard pairs on the subset,True,10000/10000
+voc | OmniCount (count.py): standard pairs on the subset,True,10000/10000
+"voc | Ours A: standard pairs, full test",True,99040/99040
+"voc | Ours B: standard pairs, full test",True,99040/99040
+omnicount | Ours A: present-class pairs,True,3754/3754
+omnicount | Ours B: present-class pairs,True,3754/3754
+omnicount | TFOC: present-class pairs,True,3754/3754
+omnicount | OmniCount: present-class pairs,True,3754/3754
+omnicount | OmniCount (count.py): present-class pairs,True,3754/3754
+omnicount | Ours A: standard pairs on the subset,True,2424/2424
+omnicount | Ours B: standard pairs on the subset,True,2424/2424
+omnicount | TFOC: standard pairs on the subset,True,2424/2424
+omnicount | OmniCount: standard pairs on the subset,True,2424/2424
+omnicount | OmniCount (count.py): standard pairs on the subset,True,2424/2424
+"omnicount | Ours A: standard pairs, full test",True,31645/31645
+"omnicount | Ours B: standard pairs, full test",True,31645/31645
+GT identical across all sources (every image-class),True,max spread 0
+VOC objects (all) = inventory,True,14976/14976
+CARPK cars = inventory,True,47500/47500
+VOC subset size,True,
+OmniCount Fruits subset size,True,

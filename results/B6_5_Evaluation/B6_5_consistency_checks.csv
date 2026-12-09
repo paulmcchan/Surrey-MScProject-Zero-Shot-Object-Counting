@@ -1,0 +1,177 @@
+check,expected,got,ok
+src.evaluation | voc | Ours A | pred_std | standard mRMSE,2.2341563542672107,2.2341563542672107,True
+src.evaluation | voc | Ours A | pred_std | mRMSE-nz,8.197537494919118,8.197537494919118,True
+src.evaluation | voc | Ours A | pred_std | MAE_nz,4.91208071278826,4.91208071278826,True
+src.evaluation | voc | Ours A | pred_std | FP units,14405.0,14405.0,True
+src.evaluation | voc | TFOC | pred_present | standard mRMSE,15.134287713100344,15.134287713100344,True
+src.evaluation | voc | TFOC | pred_present | mRMSE-nz,15.134287713100344,15.134287713100344,True
+src.evaluation | voc | TFOC | pred_present | MAE_nz,8.647405660377359,8.647405660377359,True
+src.evaluation | voc | TFOC | pred_present | FP units,0.0,0.0,True
+src.evaluation | voc | OmniCount | pred_std | standard mRMSE,31.324030348618273,31.324030348618273,True
+src.evaluation | voc | OmniCount | pred_std | mRMSE-nz,12.978574308291172,12.978574308291172,True
+src.evaluation | voc | OmniCount | pred_std | MAE_nz,7.958115183246074,7.958115183246074,True
+src.evaluation | voc | OmniCount | pred_std | FP units,218008.0,218008.0,True
+src.evaluation | omnicount | Ours A | pred_std | standard mRMSE,2.2389699263038523,2.2389699263038523,True
+src.evaluation | omnicount | Ours A | pred_std | mRMSE-nz,7.30831758487737,7.30831758487737,True
+src.evaluation | omnicount | Ours A | pred_std | MAE_nz,2.8489611081513053,2.8489611081513053,True
+src.evaluation | omnicount | Ours A | pred_std | FP units,10077.0,10077.0,True
+src.evaluation | omnicount | TFOC | pred_present | standard mRMSE,15.649653395592464,15.649653395592464,True
+src.evaluation | omnicount | TFOC | pred_present | mRMSE-nz,15.649653395592464,15.649653395592464,True
+src.evaluation | omnicount | TFOC | pred_present | MAE_nz,10.620404901438466,10.620404901438466,True
+src.evaluation | omnicount | TFOC | pred_present | FP units,0.0,0.0,True
+src.evaluation | omnicount | OmniCount | pred_std | standard mRMSE,6.587051298270692,6.587051298270692,True
+src.evaluation | omnicount | OmniCount | pred_std | mRMSE-nz,5.120193735781874,5.120193735781874,True
+src.evaluation | omnicount | OmniCount | pred_std | MAE_nz,4.035889070146819,4.035889070146819,True
+src.evaluation | omnicount | OmniCount | pred_std | FP units,8579.0,8579.0,True
+B6_1 | fsc147 | Ours A v1.1 | MAE,24.563025210084035,24.563025210084035,True
+B6_1 | fsc147 | Ours A v1.1 | RMSE,136.5859411789189,136.5859411789189,True
+B6_1 | fsc147 | Ours A v1.1 | NAE,0.3935212353174531,0.3935212353174531,True
+B6_1 | fsc147 | Ours A v1.1 | SRE,4.346619353812712,4.346619353812712,True
+B6_1 | fsc147 | Ours A v1 | MAE,24.757983193277312,24.757983193277312,True
+B6_1 | fsc147 | Ours A v1 | RMSE,136.90559220306008,136.90559220306008,True
+B6_1 | fsc147 | Ours A v1 | NAE,0.3944142018790778,0.3944142018790778,True
+B6_1 | fsc147 | Ours A v1 | SRE,4.377043724775764,4.377043724775764,True
+B6_1 | fsc147 | Ours B v1.1 | MAE,26.87310924369748,26.873109243697478,True
+B6_1 | fsc147 | Ours B v1.1 | RMSE,139.57318191272884,139.57318191272884,True
+B6_1 | fsc147 | Ours B v1.1 | NAE,0.3515511641996104,0.3515511641996104,True
+B6_1 | fsc147 | Ours B v1.1 | SRE,5.244279078372476,5.244279078372476,True
+B6_1 | fsc147 | Ours B v1 | MAE,26.88403361344538,26.88403361344538,True
+B6_1 | fsc147 | Ours B v1 | RMSE,139.60100406563862,139.60100406563862,True
+B6_1 | fsc147 | Ours B v1 | NAE,0.3516181817919037,0.35161818179190374,True
+B6_1 | fsc147 | Ours B v1 | SRE,5.246320373687932,5.246320373687932,True
+B6_1 | fsc147 | B0 | MAE,33.05882352941177,33.05882352941177,True
+B6_1 | fsc147 | B0 | RMSE,144.07566872767842,144.07566872767842,True
+B6_1 | fsc147 | B0 | NAE,0.3959142357447516,0.3959142357447516,True
+B6_1 | fsc147 | B0 | SRE,4.907160066748939,4.907160066748939,True
+B6_1 | carpk | Ours A v1.1 | MAE,7.26797385620915,7.26797385620915,True
+B6_1 | carpk | Ours A v1.1 | RMSE,9.897073795661807,9.897073795661807,True
+B6_1 | carpk | Ours A v1.1 | NAE,0.0855400493315046,0.08554004933150465,True
+B6_1 | carpk | Ours A v1.1 | SRE,0.93287700561455,0.93287700561455,True
+B6_1 | carpk | Ours A v1 | MAE,7.26797385620915,7.26797385620915,True
+B6_1 | carpk | Ours A v1 | RMSE,9.897073795661807,9.897073795661807,True
+B6_1 | carpk | Ours A v1 | NAE,0.0855400493315046,0.08554004933150465,True
+B6_1 | carpk | Ours A v1 | SRE,0.93287700561455,0.93287700561455,True
+B6_1 | carpk | Ours B v1.1 | MAE,15.128540305010894,15.128540305010894,True
+B6_1 | carpk | Ours B v1.1 | RMSE,19.15582245086499,19.15582245086499,True
+B6_1 | carpk | Ours B v1.1 | NAE,0.152904273726717,0.15290427372671708,True
+B6_1 | carpk | Ours B v1.1 | SRE,1.7433888937639814,1.7433888937639814,True
+B6_1 | carpk | Ours B v1 | MAE,15.128540305010894,15.128540305010894,True
+B6_1 | carpk | Ours B v1 | RMSE,19.15582245086499,19.15582245086499,True
+B6_1 | carpk | Ours B v1 | NAE,0.152904273726717,0.15290427372671708,True
+B6_1 | carpk | Ours B v1 | SRE,1.7433888937639814,1.7433888937639814,True
+B6_1 | carpk | B0 | MAE,30.880174291939,30.880174291939,True
+B6_1 | carpk | B0 | RMSE,41.26100566194787,41.26100566194787,True
+B6_1 | carpk | B0 | NAE,0.6146915238594326,0.6146915238594326,True
+B6_1 | carpk | B0 | SRE,4.8829655843956425,4.8829655843956425,True
+"B6_2 | omnicount | standard, full test | all | Ours A | standard mRMSE",2.2389699263038523,2.2389699263038523,True
+"B6_2 | omnicount | standard, full test | all | Ours A | mRMSE-nz",7.30831758487737,7.30831758487737,True
+"B6_2 | omnicount | standard, full test | all | Ours A | MAE_nz",2.8489611081513053,2.8489611081513053,True
+"B6_2 | omnicount | standard, full test | all | Ours A | RMSE_nz",8.673762173344636,8.673762173344636,True
+"B6_2 | omnicount | standard, full test | all | Ours A | NAE_nz",1.1553421855872017,1.155342185587202,True
+"B6_2 | omnicount | standard, full test | all | Ours A | FP units",10077.0,10077.0,True
+B6_2 | omnicount | Ours A | OmniCount-code m_rmse_nz,0.3585574638731721,0.3585574638731721,True
+"B6_2 | omnicount | standard, full test | all | Ours B | standard mRMSE",2.6792210687996447,2.6792210687996447,True
+"B6_2 | omnicount | standard, full test | all | Ours B | mRMSE-nz",8.786884413394528,8.786884413394528,True
+"B6_2 | omnicount | standard, full test | all | Ours B | MAE_nz",3.35881726158764,3.3588172615876397,True
+"B6_2 | omnicount | standard, full test | all | Ours B | RMSE_nz",10.424615862294328,10.424615862294328,True
+"B6_2 | omnicount | standard, full test | all | Ours B | NAE_nz",1.3621630735685215,1.3621630735685217,True
+"B6_2 | omnicount | standard, full test | all | Ours B | FP units",9668.0,9668.0,True
+B6_2 | omnicount | Ours B | OmniCount-code m_rmse_nz,0.4329456607767718,0.4329456607767718,True
+"B6_2 | voc | standard, full test | all | Ours A | standard mRMSE",2.2341563542672107,2.2341563542672107,True
+"B6_2 | voc | standard, full test | all | Ours A | mRMSE-nz",8.197537494919118,8.197537494919118,True
+"B6_2 | voc | standard, full test | all | Ours A | MAE_nz",4.91208071278826,4.91208071278826,True
+"B6_2 | voc | standard, full test | all | Ours A | RMSE_nz",8.429764390121232,8.429764390121232,True
+"B6_2 | voc | standard, full test | all | Ours A | NAE_nz",3.753025828129128,3.753025828129128,True
+"B6_2 | voc | standard, full test | all | Ours A | FP units",14405.0,14405.0,True
+"B6_2 | voc | standard, full test | all | Ours B | standard mRMSE",4.599193023537409,4.599193023537409,True
+"B6_2 | voc | standard, full test | all | Ours B | mRMSE-nz",15.851086020178592,15.851086020178593,True
+"B6_2 | voc | standard, full test | all | Ours B | MAE_nz",6.935927672955975,6.935927672955975,True
+"B6_2 | voc | standard, full test | all | Ours B | RMSE_nz",15.947038755624044,15.947038755624044,True
+"B6_2 | voc | standard, full test | all | Ours B | NAE_nz",5.32161013007038,5.32161013007038,True
+"B6_2 | voc | standard, full test | all | Ours B | FP units",19994.0,19994.0,True
+"B6_2 | voc | standard, full test | non-difficult | Ours A | standard mRMSE",2.2988659615842737,2.2988659615842737,True
+"B6_2 | voc | standard, full test | non-difficult | Ours A | mRMSE-nz",8.724206954941328,8.724206954941328,True
+"B6_2 | voc | standard, full test | non-difficult | Ours A | MAE_nz",5.222586624839583,5.222586624839583,True
+"B6_2 | voc | standard, full test | non-difficult | Ours A | RMSE_nz",8.792731919441087,8.792731919441087,True
+"B6_2 | voc | standard, full test | non-difficult | Ours A | NAE_nz",4.120923607432497,4.120923607432497,True
+"B6_2 | voc | standard, full test | non-difficult | Ours A | FP units",17090.0,17090.0,True
+"B6_2 | voc | standard, full test | non-difficult | Ours B | standard mRMSE",4.645624275059236,4.645624275059236,True
+"B6_2 | voc | standard, full test | non-difficult | Ours B | mRMSE-nz",16.37868226156018,16.37868226156018,True
+"B6_2 | voc | standard, full test | non-difficult | Ours B | MAE_nz",7.372878939113075,7.372878939113075,True
+"B6_2 | voc | standard, full test | non-difficult | Ours B | RMSE_nz",16.48110974626886,16.48110974626886,True
+"B6_2 | voc | standard, full test | non-difficult | Ours B | NAE_nz",5.852646357888127,5.852646357888127,True
+"B6_2 | voc | standard, full test | non-difficult | Ours B | FP units",22623.0,22623.0,True
+B6_3 | fsc147 | SAM | MAE,46.72436974789916,46.72436974789916,True
+B6_3 | fsc147 | SAM | RMSE,138.69725206756058,138.69725206756058,True
+B6_3 | fsc147 | SAM | NAE,1.2828220260132208,1.2828220260132208,True
+B6_3 | fsc147 | SAM | SRE,8.81238826389695,8.81238826389695,True
+B6_3 | carpk | SAM | MAE,17.265795206971678,17.265795206971678,True
+B6_3 | carpk | SAM | RMSE,20.94369461739212,20.94369461739212,True
+B6_3 | carpk | SAM | NAE,0.7209690324456456,0.7209690324456456,True
+B6_3 | carpk | SAM | SRE,5.476218076238092,5.476218076238092,True
+B6_3 | fsc147 | TFOC | MAE,24.69831932773109,24.69831932773109,True
+B6_3 | fsc147 | TFOC | RMSE,137.2805169575583,137.2805169575583,True
+B6_3 | fsc147 | TFOC | NAE,0.3523431045845746,0.35234310458457463,True
+B6_3 | fsc147 | TFOC | SRE,4.429627528255843,4.429627528255843,True
+B6_3 | carpk | TFOC | MAE,37.4880174291939,37.4880174291939,True
+B6_3 | carpk | TFOC | RMSE,44.37002756822705,44.37002756822705,True
+B6_3 | carpk | TFOC | NAE,0.3970824541471115,0.3970824541471115,True
+B6_3 | carpk | TFOC | SRE,4.162847118067765,4.162847118067765,True
+"B6_3 | voc | present classes, full test | all | TFOC | mRMSE-nz",15.134287713100344,15.134287713100344,True
+"B6_3 | voc | present classes, full test | all | TFOC | MAE_nz",8.647405660377359,8.647405660377359,True
+"B6_3 | voc | present classes, full test | all | TFOC | FP units",0.0,0.0,True
+"B6_3 | voc | standard, subset | all | TFOC | standard mRMSE",12.677806685180446,12.677806685180446,True
+"B6_3 | voc | standard, subset | all | TFOC | mRMSE-nz",12.79615153213044,12.79615153213044,True
+"B6_3 | voc | standard, subset | all | TFOC | MAE_nz",7.393979057591623,7.393979057591623,True
+"B6_3 | voc | standard, subset | all | TFOC | FP units",61919.0,61919.0,True
+"B6_3 | omnicount | present classes, full test | all | TFOC | mRMSE-nz",15.649653395592464,15.649653395592464,True
+"B6_3 | omnicount | present classes, full test | all | TFOC | MAE_nz",10.620404901438466,10.620404901438466,True
+"B6_3 | omnicount | present classes, full test | all | TFOC | FP units",0.0,0.0,True
+"B6_3 | omnicount | standard, subset | all | TFOC | standard mRMSE",4.566938362256425,4.566938362256425,True
+"B6_3 | omnicount | standard, subset | all | TFOC | mRMSE-nz",4.099740370738095,4.099740370738095,True
+"B6_3 | omnicount | standard, subset | all | TFOC | MAE_nz",3.823817292006525,3.823817292006525,True
+"B6_3 | omnicount | standard, subset | all | TFOC | FP units",5700.0,5700.0,True
+B6_4 | fsc147 | OmniCount | MAE,29.339495798319327,29.339495798319327,True
+B6_4 | fsc147 | OmniCount | RMSE,137.52591199693327,137.52591199693327,True
+B6_4 | fsc147 | OmniCount | NAE,0.4515030867276544,0.4515030867276544,True
+B6_4 | fsc147 | OmniCount | SRE,4.893297497938651,4.893297497938651,True
+B6_4 | fsc147 | OmniCount (count.py) | MAE,44.62521008403361,44.62521008403361,True
+B6_4 | fsc147 | OmniCount (count.py) | RMSE,148.2231114108138,148.2231114108138,True
+B6_4 | fsc147 | OmniCount (count.py) | NAE,0.5537595531822681,0.5537595531822681,True
+B6_4 | fsc147 | OmniCount (count.py) | SRE,5.823677106044397,5.823677106044397,True
+B6_4 | carpk | OmniCount | MAE,49.673202614379086,49.673202614379086,True
+B6_4 | carpk | OmniCount | RMSE,55.14046235057605,55.140462350576044,True
+B6_4 | carpk | OmniCount | NAE,0.5350990912586524,0.5350990912586524,True
+B6_4 | carpk | OmniCount | SRE,5.217662044729367,5.217662044729367,True
+B6_4 | carpk | OmniCount (count.py) | MAE,77.74074074074075,77.74074074074075,True
+B6_4 | carpk | OmniCount (count.py) | RMSE,83.11009313975858,83.11009313975858,True
+B6_4 | carpk | OmniCount (count.py) | NAE,0.7555522408337938,0.7555522408337938,True
+B6_4 | carpk | OmniCount (count.py) | SRE,7.681130966756652,7.681130966756652,True
+"B6_4 | voc | present classes, full test | all | OmniCount | mRMSE-nz",15.541897688755531,15.541897688755531,True
+"B6_4 | voc | present classes, full test | all | OmniCount | MAE_nz",8.716981132075471,8.716981132075471,True
+"B6_4 | voc | present classes, full test | all | OmniCount | FP units",0.0,0.0,True
+"B6_4 | voc | standard, subset | all | OmniCount | standard mRMSE",31.324030348618276,31.324030348618273,True
+"B6_4 | voc | standard, subset | all | OmniCount | mRMSE-nz",12.978574308291172,12.978574308291172,True
+"B6_4 | voc | standard, subset | all | OmniCount | MAE_nz",7.958115183246074,7.958115183246074,True
+"B6_4 | voc | standard, subset | all | OmniCount | FP units",218008.0,218008.0,True
+"B6_4 | voc | present classes, full test | all | OmniCount (count.py) | mRMSE-nz",4.006035388840809,4.006035388840809,True
+"B6_4 | voc | present classes, full test | all | OmniCount (count.py) | MAE_nz",2.0417976939203357,2.0417976939203353,True
+"B6_4 | voc | present classes, full test | all | OmniCount (count.py) | FP units",0.0,0.0,True
+"B6_4 | voc | standard, subset | all | OmniCount (count.py) | standard mRMSE",7.686500926734867,7.686500926734867,True
+"B6_4 | voc | standard, subset | all | OmniCount (count.py) | mRMSE-nz",3.189710100181051,3.189710100181051,True
+"B6_4 | voc | standard, subset | all | OmniCount (count.py) | MAE_nz",1.8193717277486912,1.8193717277486912,True
+"B6_4 | voc | standard, subset | all | OmniCount (count.py) | FP units",50738.0,50738.0,True
+"B6_4 | omnicount | present classes, full test | all | OmniCount | mRMSE-nz",14.179539929482669,14.179539929482667,True
+"B6_4 | omnicount | present classes, full test | all | OmniCount | MAE_nz",8.272775705913691,8.272775705913691,True
+"B6_4 | omnicount | present classes, full test | all | OmniCount | FP units",0.0,0.0,True
+"B6_4 | omnicount | standard, subset | all | OmniCount | standard mRMSE",6.587051298270692,6.587051298270692,True
+"B6_4 | omnicount | standard, subset | all | OmniCount | mRMSE-nz",5.120193735781874,5.120193735781874,True
+"B6_4 | omnicount | standard, subset | all | OmniCount | MAE_nz",4.035889070146819,4.035889070146819,True
+"B6_4 | omnicount | standard, subset | all | OmniCount | FP units",8579.0,8579.0,True
+"B6_4 | omnicount | present classes, full test | all | OmniCount (count.py) | mRMSE-nz",4.447616928870318,4.447616928870318,True
+"B6_4 | omnicount | present classes, full test | all | OmniCount (count.py) | MAE_nz",2.7730420884389986,2.7730420884389986,True
+"B6_4 | omnicount | present classes, full test | all | OmniCount (count.py) | FP units",0.0,0.0,True
+"B6_4 | omnicount | standard, subset | all | OmniCount (count.py) | standard mRMSE",2.483738910676148,2.483738910676148,True
+"B6_4 | omnicount | standard, subset | all | OmniCount (count.py) | mRMSE-nz",1.6806703136818857,1.6806703136818855,True
+"B6_4 | omnicount | standard, subset | all | OmniCount (count.py) | MAE_nz",1.1517128874388254,1.1517128874388254,True
+"B6_4 | omnicount | standard, subset | all | OmniCount (count.py) | FP units",3197.0,3197.0,True

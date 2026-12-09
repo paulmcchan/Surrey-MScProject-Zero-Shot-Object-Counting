@@ -1,0 +1,5 @@
+dataset,method,ladder fired (L1/L2),"count 0, all levels empty"
+carpk,Ours A v1.1,0,0
+carpk,Ours B v1.1,0,0
+fsc147,Ours A v1.1,3,0
+fsc147,Ours B v1.1,3,0

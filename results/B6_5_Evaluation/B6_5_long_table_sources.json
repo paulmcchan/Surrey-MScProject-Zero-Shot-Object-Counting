@@ -1,0 +1,40 @@
+{
+ "files": {
+  "fsc147|ours": 1190,
+  "carpk|ours": 459,
+  "fsc147|b0": 1190,
+  "carpk|b0": 459,
+  "omnicount|ours": 1957,
+  "voc|ours": 4952,
+  "fsc147|sam": 1190,
+  "carpk|sam": 459,
+  "fsc147|tfoc": 1190,
+  "carpk|tfoc": 459,
+  "voc|tfoc": 4952,
+  "omnicount|tfoc": 1957,
+  "fsc147|omnicount": 1191,
+  "carpk|omnicount": 459,
+  "voc|omnicount": 4953,
+  "omnicount|omnicount": 1957,
+  "fsc147|omnicount_grid64": 1191
+ },
+ "duplicates": {
+  "fsc147|ours": 0,
+  "carpk|ours": 0,
+  "fsc147|b0": 0,
+  "carpk|b0": 0,
+  "omnicount|ours": 0,
+  "voc|ours": 0,
+  "fsc147|sam": 0,
+  "carpk|sam": 0,
+  "fsc147|tfoc": 0,
+  "carpk|tfoc": 0,
+  "voc|tfoc": 0,
+  "omnicount|tfoc": 0,
+  "fsc147|omnicount": 1,
+  "carpk|omnicount": 0,
+  "voc|omnicount": 1,
+  "omnicount|omnicount": 0,
+  "fsc147|omnicount_grid64": 1
+ }
+}

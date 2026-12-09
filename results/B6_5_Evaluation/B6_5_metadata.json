@@ -1,0 +1,97 @@
+{
+  "notebook": "B6_5_Evaluation",
+  "repo_commit": "984bd0b477f9c1a0eab0b4737f8e9e54844e7abd",
+  "rule_file_recorded_utc": "2026-10-26T13:32:37+00:00",
+  "bootstrap": {
+    "n": 10000,
+    "seed": 0,
+    "unit": "image",
+    "statistic": "MAE (single) / pooled MAE_nz (multi)",
+    "p_value": "two-sided percentile bootstrap",
+    "interval": "95% percentile"
+  },
+  "sources": {
+    "fsc147|ours": 1190,
+    "carpk|ours": 459,
+    "fsc147|b0": 1190,
+    "carpk|b0": 459,
+    "omnicount|ours": 1957,
+    "voc|ours": 4952,
+    "fsc147|sam": 1190,
+    "carpk|sam": 459,
+    "fsc147|tfoc": 1190,
+    "carpk|tfoc": 459,
+    "voc|tfoc": 4952,
+    "omnicount|tfoc": 1957,
+    "fsc147|omnicount": 1191,
+    "carpk|omnicount": 459,
+    "voc|omnicount": 4953,
+    "omnicount|omnicount": 1957,
+    "fsc147|omnicount_grid64": 1191
+  },
+  "duplicates_ignored": {
+    "fsc147|ours": 0,
+    "carpk|ours": 0,
+    "fsc147|b0": 0,
+    "carpk|b0": 0,
+    "omnicount|ours": 0,
+    "voc|ours": 0,
+    "fsc147|sam": 0,
+    "carpk|sam": 0,
+    "fsc147|tfoc": 0,
+    "carpk|tfoc": 0,
+    "voc|tfoc": 0,
+    "omnicount|tfoc": 0,
+    "fsc147|omnicount": 1,
+    "carpk|omnicount": 0,
+    "voc|omnicount": 1,
+    "omnicount|omnicount": 0,
+    "fsc147|omnicount_grid64": 1
+  },
+  "integrity_checks": 59,
+  "consistency_checks": 176,
+  "methods": {
+    "single": [
+      "Ours A v1.1",
+      "Ours A v1",
+      "Ours B v1.1",
+      "Ours B v1",
+      "B0",
+      "SAM",
+      "TFOC",
+      "OmniCount",
+      "OmniCount (count.py)"
+    ],
+    "multi": [
+      "Ours A",
+      "Ours B",
+      "TFOC",
+      "OmniCount",
+      "OmniCount (count.py)"
+    ],
+    "labels": {
+      "Ours A": "GPV_R4+P[MixA] (primary)",
+      "Ours B": "GPV_K-n+P[LM0] (secondary)"
+    }
+  },
+  "omnicount_note": "declared configuration (B6_4_declarations.json); gate overridden after review (FSC-147 MAE 29.34 vs 21.46); count.py rule declared as secondary before the test run",
+  "saved": [
+    "B6_5_integrity_checks.csv",
+    "B6_5_single_class_results.csv",
+    "B6_5_published_reference.csv",
+    "B6_5_ladder_usage.csv",
+    "B6_5_bootstrap_single_class.csv",
+    "B6_5_fsc147_strata.csv",
+    "B6_5_multi_label_results.csv",
+    "B6_5_omnicount_code_metric.csv",
+    "B6_5_bootstrap_multi_label.csv",
+    "B6_5_omnicount_breakdowns.csv",
+    "B6_5_density_analysis.csv",
+    "B6_5_consistency_checks.csv",
+    "B6_5_exploratory_voc_per_class.csv",
+    "B6_5_exploratory_omnicount_grid64.csv",
+    "B6_5_exploratory_fp_per_absent_query.csv",
+    "B6_5_headline.json"
+  ],
+  "date_utc": "2026-11-02T10:26:57+00:00"
+}
